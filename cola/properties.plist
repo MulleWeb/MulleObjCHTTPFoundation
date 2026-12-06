@@ -28,14 +28,6 @@
          repo="mulle-objc-tools";
          url="https://github.com/mulle-objc/mulle-objc-tools";
          user="mulle-objc";
-      },
-      {
-         description="🧱 MulleFoundation amalgamates Foundations projects";
-         domain="github";
-         name="MulleFoundation";
-         repo="MulleFoundation";
-         url="https://github.com/MulleFoundation/MulleFoundation";
-         user="MulleFoundation";
       }
    );
 }

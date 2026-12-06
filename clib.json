@@ -36,7 +36,6 @@
    ],
    "dependencies" : {
       "MulleWeb/MulleObjCInetFoundation": "*",
-      "mulle-objc/mulle-objc-tools": "*",
-      "MulleFoundation/MulleFoundation": "*"
+      "mulle-objc/mulle-objc-tools": "*"
    }
 }
