@@ -1,3 +1,25 @@
+### 0.20.1
+
+
+* dropped the direct MulleFoundation dependency; the base Foundation classes
+  used by the NSDate formatter/parser caches (NSDateFormatter, NSLocale,
+  NSTimeZone) are now obtained transitively through MulleObjCInetFoundation
+* raised the minimum required MulleObjCInetFoundation version to 0.21
+  (accepted range now below 0.22), replacing the former MulleFoundation
+  version window check in the generated versioncheck header
+* public API is unchanged
+
+
+
+* MulleObjCHTTPFoundation no longer imports or links against MulleFoundation
+* smaller dependency footprint for users building the library
+
+
+
+* reorganize agent guidance into a situation-to-command reference
+* document build, dependency, test, and staleness workflows
+* consolidate C and mulle-objc style, memory, and API conventions
+
 ## 0.20.0
 
 

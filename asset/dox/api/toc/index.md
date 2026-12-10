@@ -373,15 +373,17 @@ Direct `mulle-sde` dependencies (from `.mulle/etc/sourcetree/config`):
   architecture (`mulleInitWithEscapedURLPartsUTF8:allowedURICharacterSet:`,
   `mulleRegisterHandler:forScheme:`) and related Foundation classes used by
   this library.
-- `MulleFoundation` — provides the base Foundation classes (e.g.
-  `NSDateFormatter`, `NSLocale`, `NSTimeZone`) used by the `NSDate`
-  formatter/parser caches.
 - `mulle-objc-list` — tool dependency used at build/reflection time.
+
+The base Foundation classes used by the `NSDate` formatter/parser caches
+(e.g. `NSDateFormatter`, `NSLocale`, `NSTimeZone`) are now reached
+transitively through `MulleObjCInetFoundation` rather than through a direct
+`MulleFoundation` dependency.
 
 ## 8. Shortcut
 
-Since the previous `index.md` was written, `NSDate+MulleHTTP.h` gained three
-class methods for parsing HTTP/RFC 1123 and RFC 3339/ISO 8601 date strings
-(`mulleDateWithHTTPDateString:`, `mulleDateWithISO8601String:`,
-`mulleDateWithString:`) and `MulleFoundation` was added as a direct
-dependency. The rest of the public API is unchanged.
+Since the previous `index.md` was written, the direct `MulleFoundation`
+dependency was dropped (its base Foundation classes are now reached
+transitively through `MulleObjCInetFoundation`), the minimum required
+`MulleObjCInetFoundation` version was raised, and the library version was
+bumped to `0.20.1`. The public API itself is unchanged.

@@ -1,6 +1,6 @@
 {
    "name" : "MulleObjCHTTPFoundation",
-   "version" : "0.20.0",
+   "version" : "0.20.1",
    "description" : "🎫 HTTP and HTML utility methods and classes for mulle-objc",
    "keywords" : [],
    "license" : "BSD-3-Clause",
