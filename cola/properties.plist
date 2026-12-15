@@ -8,7 +8,6 @@
       name="MulleObjCHTTPFoundation";
       user="MulleWeb";
       repo="MulleObjCHTTPFoundation";
-      version="0.20.1";
       homepage="https://github.com/MulleWeb/MulleObjCHTTPFoundation";
       license="BSD-3-Clause";
    };

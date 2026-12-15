@@ -1,6 +1,8 @@
 ### 0.20.1
 
 
+
+
 * dropped the direct MulleFoundation dependency; the base Foundation classes
   used by the NSDate formatter/parser caches (NSDateFormatter, NSLocale,
   NSTimeZone) are now obtained transitively through MulleObjCInetFoundation
