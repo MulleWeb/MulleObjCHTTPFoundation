@@ -27,16 +27,16 @@ else()
 endif()
 
 #
-# Generated from sourcetree: E98016C0-6BAC-41FC-A2B9-7376631179F8;MulleObjCInetFoundation;no-singlephase;
+# Generated from sourcetree: E98016C0-6BAC-41FC-A2B9-7376631179F8;MulleObjCInetFoundation;no-singlephase;MulleWebFoundation,MulleObjCInetFoundation
 # Disable with : `mulle-sourcetree mark MulleObjCInetFoundation no-link`
 # Disable for this platform: `mulle-sourcetree mark MulleObjCInetFoundation no-cmake-platform-${MULLE_UNAME}`
 # Disable for a sdk: `mulle-sourcetree mark MulleObjCInetFoundation no-cmake-sdk-<name>`
 #
 if( COLLECT_ALL_LOAD_DEPENDENCY_LIBRARIES_AS_NAMES)
-   list( APPEND ALL_LOAD_DEPENDENCY_LIBRARIES "MulleObjCInetFoundation")
+   list( APPEND ALL_LOAD_DEPENDENCY_LIBRARIES "MulleWebFoundation")
 else()
    if( NOT MULLE_OBJC_INET_FOUNDATION_LIBRARY)
-      foreach( _TMP_MULLE_OBJC_INET_FOUNDATION_LIBRARY_TARGET MulleObjCInetFoundation)
+      foreach( _TMP_MULLE_OBJC_INET_FOUNDATION_LIBRARY_TARGET MulleWebFoundation MulleObjCInetFoundation)
          if( TARGET ${_TMP_MULLE_OBJC_INET_FOUNDATION_LIBRARY_TARGET})
             set( MULLE_OBJC_INET_FOUNDATION_LIBRARY ${_TMP_MULLE_OBJC_INET_FOUNDATION_LIBRARY_TARGET})
             break()
@@ -44,6 +44,11 @@ else()
       endforeach()
       if( NOT MULLE_OBJC_INET_FOUNDATION_LIBRARY)
          find_library( MULLE_OBJC_INET_FOUNDATION_LIBRARY NAMES
+            ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
+            ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
+            ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
+            ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${MULLE_FALLBACK_LIBRARY_SUFFIX}
+            MulleWebFoundation
             ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCInetFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
             ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCInetFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
             ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleObjCInetFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
@@ -53,6 +58,11 @@ else()
          )
          if( NOT MULLE_OBJC_INET_FOUNDATION_LIBRARY AND NOT DEPENDENCY_IGNORE_SYSTEM_LIBRARIES)
             find_library( MULLE_OBJC_INET_FOUNDATION_LIBRARY NAMES
+               ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
+               ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
+               ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
+               ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${MULLE_FALLBACK_LIBRARY_SUFFIX}
+               MulleWebFoundation
                ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCInetFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
                ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCInetFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
                ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleObjCInetFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
@@ -84,7 +94,7 @@ else()
          # Search for "Definitions.cmake" and "DependenciesAndLibraries.cmake" to include.
          # Disable with: `mulle-sourcetree mark MulleObjCInetFoundation no-cmake-dependency`
          #
-         foreach( _TMP_MULLE_OBJC_INET_FOUNDATION_NAME "MulleObjCInetFoundation")
+         foreach( _TMP_MULLE_OBJC_INET_FOUNDATION_NAME "MulleWebFoundation" "MulleObjCInetFoundation")
             set( _TMP_MULLE_OBJC_INET_FOUNDATION_DIR "${_TMP_MULLE_OBJC_INET_FOUNDATION_ROOT}/include/${_TMP_MULLE_OBJC_INET_FOUNDATION_NAME}/cmake")
             # use explicit path to avoid "surprises"
             if( IS_DIRECTORY "${_TMP_MULLE_OBJC_INET_FOUNDATION_DIR}")
@@ -118,7 +128,7 @@ else()
          # Disable with: `mulle-sourcetree mark MulleObjCInetFoundation no-cmake-loader`
          #
          if( NOT NO_INHERIT_OBJC_DEPS)
-            foreach( _TMP_MULLE_OBJC_INET_FOUNDATION_NAME "MulleObjCInetFoundation")
+            foreach( _TMP_MULLE_OBJC_INET_FOUNDATION_NAME "MulleWebFoundation" "MulleObjCInetFoundation")
                set( _TMP_MULLE_OBJC_INET_FOUNDATION_FILE "${_TMP_MULLE_OBJC_INET_FOUNDATION_ROOT}/include/${_TMP_MULLE_OBJC_INET_FOUNDATION_NAME}/MulleObjCDeps+${_TMP_MULLE_OBJC_INET_FOUNDATION_NAME}.h")
                if( EXISTS "${_TMP_MULLE_OBJC_INET_FOUNDATION_FILE}")
                   list( APPEND INHERITED_OBJC_DEPS ${_TMP_MULLE_OBJC_INET_FOUNDATION_FILE})
@@ -128,7 +138,12 @@ else()
          endif()
    else()
       # Disable with: `mulle-sourcetree mark MulleObjCInetFoundation no-require-link`
-      message( SEND_ERROR "MULLE_OBJC_INET_FOUNDATION_LIBRARY was not found in ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCInetFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
+      message( SEND_ERROR "MULLE_OBJC_INET_FOUNDATION_LIBRARY was not found in ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
+${MULLE_PREFERRED_LIBRARY_PREFIX}MulleWebFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
+${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
+${MULLE_FALLBACK_LIBRARY_PREFIX}MulleWebFoundation${MULLE_FALLBACK_LIBRARY_SUFFIX}
+MulleWebFoundation
+${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCInetFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
 ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCInetFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
 ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleObjCInetFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
 ${MULLE_FALLBACK_LIBRARY_PREFIX}MulleObjCInetFoundation${MULLE_FALLBACK_LIBRARY_SUFFIX}
